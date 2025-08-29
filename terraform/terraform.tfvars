@@ -1,0 +1,7 @@
+aws_region         = "af-south-1"
+ami_id             = "ami-0d2f1a9883779f2e3"  
+instance_type      = "t3.small"
+key_name           = "your-key-pair-name"
+vpc_id             = "vpc-06dd936be750fe40e"
+subnet_id          = "subnet-08b064891c9d71cd0"
+security_group_id  = "sg-0df4357adc7e1ee6f"
